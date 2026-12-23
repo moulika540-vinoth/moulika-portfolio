@@ -1,5 +1,6 @@
 # V. Moulika: Portfolio (React + Vite)
-
+## Live portfolio
+[View my portfolio](https://moulika-portfolio.netlify.app)
 ## Run on Windows
 0. Install Node.js LTS from https://nodejs.org, then restart VS Code.
 1. Right-click the ZIP and choose Extract All.
