@@ -52,7 +52,7 @@ export const projects = [
     text: 'A capstone project designed to help students organize their study activities and manage their learning schedules through a web-based application.',
     tags: ['React.js', 'Node.js', 'Express.js', 'MongoDB'],
     github: gh + 'capstone-project',
-    demo: '' },
+    demo: 'https://capstone-project-1-y4y2.onrender.com/' },
 ]
 
 // Sections appear only when you add items.
